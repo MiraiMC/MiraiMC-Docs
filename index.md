@@ -11,10 +11,10 @@ hero:
   tagline: "有关使用 MiraiMC 的一切东西都在这里"
   actions:
     - theme: brand
-      text: 快速开始（服主）
+      text: 快速开始
       link: /tutorial/server
     - theme: alt
-      text: 从 Modrinth 下载
+      text: 下载
       link: https://modrinth.com/plugin/miraimc
 
 features:
